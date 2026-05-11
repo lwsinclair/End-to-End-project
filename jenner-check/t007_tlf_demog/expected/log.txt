@@ -1,0 +1,175 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA adams.adsl
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: Read 11 rows from DATALINES.
+NOTE: Wrote adams.adsl (11 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adsl
+
+
+NOTE: Read 11 rows from adams.adsl.
+NOTE: Wrote adsl (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adsl01
+
+
+NOTE: Read 10 rows from adsl.
+NOTE: Wrote adsl01 (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=adsl01
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 20 rows from adsl01.
+NOTE: Wrote adsl1 (20 rows, 7 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable N1 = 4
+NOTE: Macro variable N2 = 3
+NOTE: Macro variable N3 = 3
+NOTE: Macro variable N4 = 10
+NOTE: PROC SQL statement used.
+N counts: n1=4 n2=3 n3=3 n4=10
+NOTE: PROC MEANS
+NOTE: Output dataset age1 has 4 observations and 9 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA age2
+
+
+NOTE: Read 4 rows from age1.
+NOTE: Wrote age2 (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=age2
+
+NOTE: Created 4 rows.
+NOTE: Output written to ./work/age3.avro.
+NOTE: DATA age4
+
+
+NOTE: Read 4 rows from age3.
+NOTE: Wrote age4 (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA age_group
+
+
+NOTE: Read 20 rows from adsl1.
+NOTE: Wrote age_group (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset age_group_freq has 4 observations and 8 variables.
+NOTE: ODS plot written: freq_mosaic_age_group_trt01pn.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA agefr
+
+
+NOTE: Read 4 rows from age_group_freq.
+NOTE: Wrote agefr (4 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TRANSPOSE data=agefr
+
+NOTE: Created 1 rows.
+NOTE: Output written to ./work/agegr.avro.
+NOTE: DATA agegr1
+
+
+NOTE: Read 1 rows from agegr.
+NOTE: Wrote agegr1 (1 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset sex1 has 7 observations and 8 variables.
+NOTE: ODS plot written: freq_mosaic_sex_trt01pn.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA sex2
+
+
+NOTE: Read 7 rows from sex1.
+NOTE: Wrote sex2 (7 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=sex2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 7 rows from sex2.
+NOTE: Wrote sex2 (7 rows, 9 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=sex2
+
+NOTE: Created 2 rows.
+NOTE: Output written to ./work/sex3.avro.
+NOTE: DATA sex4
+
+
+NOTE: Read 2 rows from sex3.
+NOTE: Wrote sex4 (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset race1 has 9 observations and 8 variables.
+NOTE: ODS plot written: freq_mosaic_race_trt01pn.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA race2
+
+
+NOTE: Read 9 rows from race1.
+NOTE: Wrote race2 (9 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=race2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 9 rows from race2.
+NOTE: Wrote race2 (9 rows, 9 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=race2
+
+NOTE: Created 3 rows.
+NOTE: Output written to ./work/race3.avro.
+NOTE: DATA race4
+
+
+NOTE: Read 3 rows from race3.
+NOTE: Wrote race4 (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA final
+
+
+NOTE: Read 4 rows from age4.
+NOTE: Read 5 rows from agegr1.
+NOTE: Read 7 rows from sex4.
+NOTE: Read 10 rows from race4.
+NOTE: Wrote final (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=final
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_sdtm_dm",
+  "source_file": "dm.sas",
+  "source_blob_sha": "5a8abc45193280c4e1488a68d43f340c885973ba",
+  "source_commit": "66da9e4d9cfbd2398fcd30a32018146029be6f4d",
+  "tier": "mock_data",
+  "notes": "DM (Demographics) SDTM build. Original reads end.dem + end.crt from author's local disk; autoexec stages small fixtures (5 demographics rows, 3 country rows) with the same column shape. xpt-export to local disk removed; output is the in-memory DM dataset printed via PROC PRINT."
+}

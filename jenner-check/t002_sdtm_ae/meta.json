@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sdtm_ae",
+  "source_file": "ae.sas",
+  "source_blob_sha": "1fbeb3e4b7553235d618bc0c745c56ecf8e1a4fa",
+  "source_commit": "66da9e4d9cfbd2398fcd30a32018146029be6f4d",
+  "tier": "mock_data",
+  "notes": "AE (Adverse Events) SDTM build. Original reads end.aes_new (raw events) and sdtm.dm (demographics built by dm.sas). Autoexec stages a 5-event fixture and a 3-subject DM fixture matching the column shape. xpt-export removed; output is sdtm.ae printed via PROC PRINT."
+}

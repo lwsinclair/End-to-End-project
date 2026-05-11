@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_sdtm_ds",
+  "source_file": "ds.sas",
+  "source_blob_sha": "3f186b25884d52ac9e761bee05df6eedfdaac0e8",
+  "source_commit": "66da9e4d9cfbd2398fcd30a32018146029be6f4d",
+  "tier": "mock_data",
+  "notes": "DS (Disposition) SDTM build. Original reads end.disp (study-completion records), end.bsl (randomization dates), and sdtm.dm. Autoexec stages 5-subject fixtures across both sources. xpt-export removed; output is sdtm.ds printed via PROC PRINT. Exercises IN operator, PROPCASE, and conditional date-format swaps."
+}

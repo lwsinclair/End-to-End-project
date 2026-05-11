@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_adam_adex",
+  "source_file": "adex.sas",
+  "source_blob_sha": "d7ae0a575e631c4be1cb7f12dd9ddbf0295990de",
+  "source_commit": "66da9e4d9cfbd2398fcd30a32018146029be6f4d",
+  "tier": "mock_data",
+  "notes": "ADEX (Analysis Exposure) ADaM build. Original reads adam.adsl (output of adsl.sas, which itself reads 8+ SDTM domains). Reproducing the full adsl.sas chain inside one bundle is impractical, so the autoexec stages adam.adsl directly with the ~24 columns adex.sas touches. Exercises EXDURDY/EXDURMN/EXDURWK/EXDURYR arithmetic and CATX building of multi-value PARAMCD/PARAM."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_tlf_demog",
+  "source_file": "14.1.2.1 tlf.sas",
+  "source_blob_sha": "9e9bd27d3e83c5e6a34af3fc356d646ce6e93725",
+  "source_commit": "66da9e4d9cfbd2398fcd30a32018146029be6f4d",
+  "tier": "mock_data",
+  "notes": "TLF 14.1.2.1 Demographics Summary. Original reads adams.adsl (ADaM ADSL) and adams.adbl (baseline vitals) and emits an RTF report. We stage adams.adsl with 10 safety-population subjects across 3 treatment arms + 1 non-safety subject. Statistical core preserved: PROC SUMMARY for age stats, PROC FREQ for age-group/sex/race counts, PROC TRANSPOSE pivoting, PROC SQL with INTO :n1..:n4. The height/weight/BMI/creatinine sections that need adams.adbl are omitted; the RTF/PROC REPORT tail (writes to author's local disk) replaced with an in-memory PROC PRINT of the final report-ready table. The sex and race PROC FREQ blocks use TABLE row*col cross-product form instead of BY+TABLE+OUT= (which Jenner currently rejects with an avro read error)."
+}

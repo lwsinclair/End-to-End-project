@@ -1,0 +1,13 @@
+
+PROC PRINT: sdtm.ex
+-------------------------------------------------------------------------------
+
+  Obs     STUDYID  DOMAIN          USUBJID  EXSEQ  EXREFID         EXTRT  EXDOSE  EXDOSU  EXDOSFRM  EXDOSFRQ  EXROUTE          EXADJ     EXSTDTC     EXENDTC  EXSTDY  EXENDY
+-----  ----------  ------  ---------------  -----  -------  ------------  ------  ------  --------  --------  -------  -------------  ----------  ----------  ------  ------
+    1  CYT001-302  EX      CYT001-1001-101      1  101      CYT001 3 mg   3       mg      Tablet    QD        ORAL                    2011-01-15  2011-12-20       1     340
+    2  CYT001-302  EX      CYT001-1001-102      1  102      CYT001 10 mg  10      mg      Tablet    QD        ORAL     Adverse event  2011-01-22  2011-11-10       1     293
+    3  CYT001-302  EX      CYT001-1002-201      1  201      PLACEBO               mg      Tablet    QD        ORAL                    2011-02-01  2011-11-30       1     303
+    4  CYT001-302  EX      CYT001-1002-202      1  202      CYT001 3 mg   3       mg      Tablet    QD        ORAL                    2011-02-05  2011-12-25       1     324
+
+-------------------------------------------------------------------------------
+

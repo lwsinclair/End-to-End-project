@@ -1,0 +1,32 @@
+{
+  "_captured_at": "2026-05-12T00:50:00Z",
+  "_captured_run_id": "r_019e1822f6c67680a3d1c4b94dee706e",
+  "_captured_from": "https://api.jenneranalytics.com/v1/run",
+  "_jenner_version": "0.14.2",
+
+  "status": "ok",
+  "exit_code": 0,
+
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Wrote ae2 (5 rows, 15 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 17 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "output_contains": [
+    "PROC PRINT: sdtm.ae",
+    "CYT001-1001-101",
+    "Headache",
+    "Nausea",
+    "Chest pain",
+    "Dizziness"
+  ],
+
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

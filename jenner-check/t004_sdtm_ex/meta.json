@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_sdtm_ex",
+  "source_file": "ex.sas",
+  "source_blob_sha": "c34dad2ee535fe9162b0c57b375729d299c01ef1",
+  "source_commit": "66da9e4d9cfbd2398fcd30a32018146029be6f4d",
+  "tier": "mock_data",
+  "notes": "EX (Exposure) SDTM build. Original reads end.dra (drug administration records) and end.dem (for treatment-arm planned dose). Autoexec stages a 4-subject fixture with mixed dose levels (3mg, 10mg, placebo). xpt-export removed; output is sdtm.ex printed via PROC PRINT. Exercises SCAN with multi-char delimiter and study-day arithmetic across two merged streams."
+}

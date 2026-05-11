@@ -1,0 +1,14 @@
+
+PROC PRINT: sdtm.ae
+-------------------------------------------------------------------------------
+
+  Obs     STUDYID  DOMAIN          USUBJID  AESEQ      AETERM     AEDECOD     AESEV  AESER             AEACN             AEREL                 AEOUT  AESDTH  AESHOSP     AESTDTC     AEENDTC  AESTDY  AEENDY
+-----  ----------  ------  ---------------  -----  ----------  ----------  --------  -----  ----------------  ----------------  --------------------  ------  -------  ----------  ----------  ------  ------
+    1  CYT001-302  AE      CYT001-1001-101      1  Headache    Headache    MILD      No     DOSE NOT CHANGED  UNRELATED         RECOVERED/RESOLVED            N        2011-02-02  2011-02-03      19      20
+    2  CYT001-302  AE      CYT001-1001-101      2  Nausea      Nausea      MODERATE  No     DOSE NOT CHANGED  POSSIBLY RELATED  RECOVERED/RESOLVED            N        2011-02-10  2011-02-12      27      29
+    3  CYT001-302  AE      CYT001-1001-102      1  Fatigue     Fatigue     MILD      No     DOSE NOT CHANGED  UNRELATED         RECOVERING/RESOLVING          N        2011-03-05  2011-03-10      43      48
+    4  CYT001-302  AE      CYT001-1001-102      2  Chest pain  Chest pain  SEVERE    Yes    DRUG WITHDRAWN    PROBABLY RELATED  death                 Y       Y        2011-11-01  2011-11-05     284     288
+    5  CYT001-302  AE      CYT001-1002-201      1  Dizziness   Dizziness   MILD      No     DOSE NOT CHANGED  UNRELATED         RECOVERED/RESOLVED            N        2011-02-15  2011-02-16      15      16
+
+-------------------------------------------------------------------------------
+

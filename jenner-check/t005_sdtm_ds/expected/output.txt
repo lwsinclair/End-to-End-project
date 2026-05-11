@@ -1,0 +1,14 @@
+
+PROC PRINT: sdtm.ds
+-------------------------------------------------------------------------------
+
+  Obs     STUDYID  DOMAIN          USUBJID         DSSEQ      DSTERM  DSDECOD               DSCAT  DSSCAT     DSSTDTC  DSSTDY
+-----  ----------  ------  ---------------  ------------  ----------  -------  ------------------  ------  ----------  ------
+    1  CYT001-302          CYT001-1001-101                RANDOMIZED           PROTOCOL MILESTONE          2011-01-15
+    2  CYT001-302          CYT001-1001-102                RANDOMIZED           PROTOCOL MILESTONE          2011-01-22
+    3  CYT001-302          CYT001-1002-201                RANDOMIZED           PROTOCOL MILESTONE          2011-02-01
+    4  CYT001-302          CYT001-1002-202                RANDOMIZED           PROTOCOL MILESTONE          2011-02-05
+    5  CYT001-302          CYT001-1003-301                RANDOMIZED           PROTOCOL MILESTONE          2011-03-10
+
+-------------------------------------------------------------------------------
+

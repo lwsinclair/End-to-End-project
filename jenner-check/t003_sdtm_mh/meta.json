@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_sdtm_mh",
+  "source_file": "mh.sas",
+  "source_blob_sha": "2aa12e350b5e97c557cfd38fd5ee045006143a89",
+  "source_commit": "66da9e4d9cfbd2398fcd30a32018146029be6f4d",
+  "tier": "mock_data",
+  "notes": "MH (Medical History) SDTM build. Original reads end.odi (other diagnoses) and end.bsl (baseline pulmonary hypertension diagnosis). Autoexec stages 5 history rows for 3 subjects + 3 PAH baseline rows. xpt-export removed; output is sdtm.mh printed via PROC PRINT."
+}
